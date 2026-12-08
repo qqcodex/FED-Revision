@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech Workshop Registration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">STUDENT TECH EVENTS</p>
+      <h1>Tech Workshop Registration</h1>
+      <p>Explore practical workshops and register your interest.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro" aria-labelledby="workshops-heading">
+      <h2 id="workshops-heading">Upcoming workshops</h2>
+      <p>Choose a workshop to learn a new digital skill.</p>
+      <div class="workshop-list">
+        <article class="workshop-card">
+          <p class="badge">HTML</p>
+          <h3>Build Your First Webpage</h3>
+          <p>Learn to structure a simple webpage.</p>
+          <p class="workshop-meta">Monday · 2:00 PM</p>
+        </article>
+        <article class="workshop-card">
+          <p class="badge">CSS</p>
+          <h3>Style with Flexbox</h3>
+          <p>Arrange interface components with CSS.</p>
+          <p class="workshop-meta">Wednesday · 3:00 PM</p>
+        </article>
+        <article class="workshop-card">
+          <p class="badge">JavaScript</p>
+          <h3>Make Pages Interactive</h3>
+          <p>Connect a button to an event listener.</p>
+          <p class="workshop-meta">Friday · 10:00 AM</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="registration" aria-labelledby="register-heading">
+      <h2 id="register-heading">Register your interest</h2>
+      <p>Complete the form below. It is a visual practice form and does not send data.</p>
+      <form id="registration-form">
+        <div class="form-row">
+          <div class="field">
+            <label for="student-name">Name</label>
+            <input id="student-name" name="studentName" type="text" required>
+          </div>
+          <div class="field">
+            <label for="student-email">Email</label>
+            <input id="student-email" name="studentEmail" type="email" required>
+          </div>
+        </div>
+        <div><!-- TASK 1: Add a labelled select control here.
+             label for="workshop"; select id="workshop" name="workshop" required.
+             Options: Choose a workshop (empty value), HTML Basics (html),
+             CSS Flexbox (css), JavaScript Events (javascript). -->
+          <label for="workshop">Preferred Workshop</label>
+          <select id="workshop" name="workshop" required>
+            <option value="">Choose a workshop</option>
+            <option value="html">HTML Basics</option>
+            <option value="css">CSS Flexbox</option>
+            <option value="javascript">JavaScript Events</option>
+          </select>
+        </div>
+        <button type="button" class="register-button">Register Interest</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>FED Revision Exercise 4 · HTML and CSS only</p>
+  </footer>
+</body>
+</html>

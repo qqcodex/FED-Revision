@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f6f3f9;
+  color: #28313b;
+  font: 16px/1.5 system-ui, Arial, sans-serif;
+}
+
+.container {
+  max-width: 880px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border: 1px solid #e4d8ea;
+  border-radius: 14px;
+}
+
+.eyebrow {
+  color: #6e298d;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+h1 {
+  color: #6e298d;
+}
+
+button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 7px;
+  background: #6e298d;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+#message {
+  color: #625a68;
+}
+
+.resource-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.resource-card {
+  flex: 1 1 220px;
+  padding: 16px;
+  border: 1px solid #e3d8eb;
+  border-radius: 10px;
+  background: #faf7fc;
+}
+
+.resource-card h2 {
+  margin: 0 0 8px;
+  color: #3e2950;
+  font-size: 1.1rem;
+}
+
+.resource-card p {
+  margin: 4px 0;
+}

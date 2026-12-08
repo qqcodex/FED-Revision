@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Task Manager</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Study Task Manager</h1>
+    <p>FED Common Test Revision · Exercise 3</p>
+
+    <form id="task-form">
+      <label for="task-input">New task</label>
+      <input id="task-input" placeholder="Enter a study task">
+      <button type="submit">Add task</button>
+    </form>
+
+    <p id="task-status">3 tasks · 0 completed</p>
+    <ul id="task-list">
+      <li class="task-item">
+        <span class="task-label">Revise JavaScript functions</span>
+        <button type="button" class="complete-btn">Mark complete</button>
+      </li>
+      <li class="task-item">
+        <span class="task-label">Practise DOM selectors</span>
+        <button type="button" class="complete-btn">Mark complete</button>
+      </li>
+      <li class="task-item">
+        <span class="task-label">Review CSS Flexbox</span>
+        <button type="button" class="complete-btn">Mark complete</button>
+      </li>
+    </ul>
+    <p>Changes reset when the page reloads.</p>
+  </main>
+</body>
+</html>

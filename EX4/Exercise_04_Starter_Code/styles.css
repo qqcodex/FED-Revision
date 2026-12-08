@@ -1,0 +1,160 @@
+/* FED CT Revision Exercise 4: Responsive Event Registration Page */
+/* Keep the existing styles and complete the numbered TODOs. */
+
+/* Base styles are prepared. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 16px/1.5 system-ui, Arial, sans-serif;
+  color: #26313c;
+  background: #f6f3f9;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.site-header {
+  padding: 36px 0;
+  background: #6e298d;
+  color: white;
+}
+
+.site-header h1 {
+  margin: 4px 0;
+  font-size: 2rem;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+
+main {
+  padding-top: 28px;
+  padding-bottom: 36px;
+}
+
+h2 {
+  margin-bottom: 4px;
+  color: #60267e;
+}
+
+.workshop-card,
+.registration {
+  background: white;
+  border: 1px solid #e4d8ea;
+  border-radius: 12px;
+}
+
+.workshop-card {
+  padding: 18px;
+}
+
+.workshop-card h3 {
+  margin: 8px 0;
+  color: #39284a;
+}
+
+.badge {
+  display: inline-block;
+  margin: 0;
+  padding: 4px 10px;
+  border-radius: 30px;
+  background: #eee2f5;
+  color: #61267e;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.workshop-meta {
+  font-weight: 600;
+  color: #61536b;
+}
+
+.registration {
+  margin-top: 30px;
+  padding: 24px;
+}
+
+.field {
+  margin: 12px 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 650;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #a79ab1;
+  border-radius: 7px;
+  font: inherit;
+  background: white;
+}
+
+.register-button {
+  margin-top: 12px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 7px;
+  background: #6e298d;
+  color: white;
+  font: inherit;
+}
+
+.site-footer {
+  padding: 18px;
+  text-align: center;
+  color: #65596c;
+}
+
+/* TASK 2: Use Flexbox to display three workshop cards in one desktop row.
+   Add display: flex and gap: 16px to .workshop-list. */
+.workshop-list {
+  /* TODO */
+  display: flex;
+  gap: 16px;
+}
+
+/* TASK 3: Make the three cards share the row width equally.
+   Use flex: 1 on .workshop-card. */
+.workshop-card {
+  /* TODO */
+  flex: 1;
+}
+
+/* TASK 4: Arrange Name and Email fields side by side on desktop.
+   Use display: flex and gap: 16px on .form-row.
+   Use flex: 1 on .form-row .field. */
+.form-row {
+  /* TODO */
+  display: flex;
+  gap: 16px;
+}
+
+.form-row .field {
+  /* TODO */
+  flex: 1;
+}
+
+/* TASK 5: Add a media query for screens 600px wide or narrower.
+   Set flex-direction: column for .workshop-list and .form-row. */
+/* TODO: Write the @media rule here. */
+@media (max-width: 600px) {
+  .workshop-list,
+  .form-row {
+    flex-direction: column;
+  }
+}
